@@ -1,0 +1,33 @@
+{
+  "detailView": [
+    {
+      "label": "Dry for",
+      "displayType": "state",
+      "state": {
+        "label": "{{noWaterTime.value}} min"
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Dry for",
+        "displayType": "numberField",
+        "numberField": {
+          "value": "noWaterTime.value",
+          "valueType": "integer",
+          "range": [
+            0,
+            10080
+          ]
+        }
+      }
+    ],
+    "actions": []
+  },
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  }
+}

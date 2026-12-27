@@ -1,0 +1,11 @@
+# Local working files, not part of the driver
+*.json
+!capabilities/*.json
+!presentations/*.json
+!profiles/*.json
+
+# Logs and temporary files
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

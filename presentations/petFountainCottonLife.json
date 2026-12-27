@@ -1,0 +1,33 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Cotton life",
+      "displayType": "state",
+      "state": {
+        "label": "{{cottonLife.value}} d"
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Cotton life",
+        "displayType": "numberField",
+        "numberField": {
+          "value": "cottonLife.value",
+          "valueType": "integer",
+          "range": [
+            0,
+            30
+          ]
+        }
+      }
+    ],
+    "actions": []
+  }
+}

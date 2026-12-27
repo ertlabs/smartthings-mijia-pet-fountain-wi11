@@ -1,0 +1,70 @@
+{
+  "detailView": [
+    {
+      "label": "Mode",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setMode",
+          "alternatives": [
+            {
+              "key": "common",
+              "value": "Standard",
+              "type": "inactive"
+            },
+            {
+              "key": "smart",
+              "value": "Smart (10 min on, 10 min off)",
+              "type": "active"
+            }
+          ],
+          "argumentType": "string"
+        },
+        "state": {
+          "value": "mode.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "common",
+              "value": "Standard",
+              "type": "inactive"
+            },
+            {
+              "key": "smart",
+              "value": "Smart (10 min on, 10 min off)",
+              "type": "active"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Mode",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "common",
+              "value": "Standard"
+            },
+            {
+              "key": "smart",
+              "value": "Smart (10 min on, 10 min off)"
+            }
+          ],
+          "value": "mode.value",
+          "valueType": "string"
+        }
+      }
+    ],
+    "actions": []
+  },
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "detailView": [
+    {
+      "label": "Indicator light",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setLight",
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "inactive"
+            }
+          ],
+          "argumentType": "string"
+        },
+        "state": {
+          "value": "light.value",
+          "valueType": "string",
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On",
+              "type": "active"
+            },
+            {
+              "key": "off",
+              "value": "Off",
+              "type": "inactive"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Indicator light",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "On"
+            },
+            {
+              "key": "off",
+              "value": "Off"
+            }
+          ],
+          "value": "light.value",
+          "valueType": "string"
+        }
+      }
+    ],
+    "actions": []
+  },
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "detailView": [
+    {
+      "label": "Lid",
+      "displayType": "state",
+      "state": {
+        "label": "{{lidUp.value}}",
+        "alternatives": [
+          {
+            "key": "on",
+            "value": "Open",
+            "type": "active"
+          },
+          {
+            "key": "off",
+            "value": "Closed",
+            "type": "inactive"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Lid",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "Open"
+            },
+            {
+              "key": "off",
+              "value": "Closed"
+            }
+          ],
+          "value": "lidUp.value",
+          "valueType": "string"
+        }
+      }
+    ],
+    "actions": []
+  },
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  }
+}

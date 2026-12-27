@@ -1,0 +1,171 @@
+name: mmgg-pet-waterer-wi11-v9
+components:
+- id: main
+  capabilities:
+  - id: switch
+    version: 1
+  - id: valleyresearch51028.petFountainNoWater
+    version: 1
+  - id: valleyresearch51028.petFountainDryTime
+    version: 1
+  - id: valleyresearch51028.petFountainPumpBlocked
+    version: 1
+  - id: valleyresearch51028.petFountainLidUp
+    version: 1
+  - id: valleyresearch51028.petFountainMode
+    version: 1
+  - id: valleyresearch51028.petFountainIndicatorLight
+    version: 1
+  - id: filterState
+    version: 1
+  - id: valleyresearch51028.petFountainCottonLife
+    version: 1
+  - id: valleyresearch51028.petFountainCleanDue
+    version: 1
+  - id: valleyresearch51028.petFountainFault
+    version: 1
+  - id: refresh
+    version: 1
+  categories:
+  - name: PetWaterDispenser
+deviceConfig:
+  dashboard:
+    states:
+    - component: main
+      capability: switch
+      version: 1
+      group: main
+      values:
+      - label: "{{switch.value}}"
+      composite: true
+    - component: main
+      capability: valleyresearch51028.petFountainNoWater
+      version: 1
+      group: main
+      values:
+      - label: " {{noWater.value}}"
+      composite: true
+    - component: main
+      capability: valleyresearch51028.petFountainDryTime
+      version: 1
+      group: main
+      values:
+      - label: " {{noWaterTime.value}} min dry"
+      composite: true
+    actions:
+    - component: main
+      capability: switch
+      version: 1
+    basicPlus: []
+  detailView:
+  - component: main
+    capability: switch
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainNoWater
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainDryTime
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainMode
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainPumpBlocked
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainLidUp
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainFault
+    version: 1
+  - component: main
+    capability: filterState
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainCottonLife
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainCleanDue
+    version: 1
+  - component: main
+    capability: valleyresearch51028.petFountainIndicatorLight
+    version: 1
+  - component: main
+    capability: refresh
+    version: 1
+  automation:
+    conditions:
+    - component: main
+      capability: switch
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainNoWater
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainDryTime
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainPumpBlocked
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainLidUp
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainFault
+      version: 1
+    - component: main
+      capability: filterState
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainCottonLife
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainCleanDue
+      version: 1
+    actions:
+    - component: main
+      capability: switch
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainMode
+      version: 1
+    - component: main
+      capability: valleyresearch51028.petFountainIndicatorLight
+      version: 1
+    - component: main
+      capability: refresh
+      version: 1
+preferences:
+- name: ipAddress
+  title: IP Address
+  description: Local IP address of the fountain. Reserve it in DHCP.
+  required: true
+  preferenceType: string
+  definition:
+    stringType: text
+    default: ""
+- name: token
+  title: Token
+  description: 32-character Xiaomi device token. Treat it like a password.
+  required: true
+  preferenceType: string
+  definition:
+    stringType: text
+    default: ""
+- name: pollingInterval
+  title: Polling interval (seconds)
+  description: How often the driver reads the device state.
+  required: false
+  preferenceType: integer
+  definition:
+    minimum: 30
+    maximum: 300
+    default: 60
+- name: createDev
+  title: Create another device
+  description: Turn on to create a second device of the same model.
+  required: false
+  preferenceType: boolean
+  definition:
+    default: false

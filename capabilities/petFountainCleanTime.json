@@ -1,0 +1,34 @@
+{
+  "name": "Pet Fountain Clean Due",
+  "attributes": {
+    "cleanTime": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 7
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "d"
+            ],
+            "default": "d"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      }
+    }
+  },
+  "commands": {
+    "resetClean": {
+      "name": "resetClean",
+      "arguments": []
+    }
+  }
+}

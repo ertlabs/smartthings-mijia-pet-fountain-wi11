@@ -1,0 +1,51 @@
+{
+  "detailView": [
+    {
+      "label": "Fault",
+      "displayType": "state",
+      "state": {
+        "label": "{{fault.value}}",
+        "alternatives": [
+          {
+            "key": "fault",
+            "value": "FAULT",
+            "type": "active"
+          },
+          {
+            "key": "noFaults",
+            "value": "No faults",
+            "type": "inactive"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Fault",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "fault",
+              "value": "FAULT"
+            },
+            {
+              "key": "noFaults",
+              "value": "No faults"
+            }
+          ],
+          "value": "fault.value",
+          "valueType": "string"
+        }
+      }
+    ],
+    "actions": []
+  },
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  }
+}

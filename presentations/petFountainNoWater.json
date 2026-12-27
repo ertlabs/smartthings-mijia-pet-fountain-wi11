@@ -1,0 +1,51 @@
+{
+  "detailView": [
+    {
+      "label": "Water",
+      "displayType": "state",
+      "state": {
+        "label": "{{noWater.value}}",
+        "alternatives": [
+          {
+            "key": "on",
+            "value": "Water OK",
+            "type": "inactive"
+          },
+          {
+            "key": "off",
+            "value": "NO WATER",
+            "type": "active"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Water",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "Water OK"
+            },
+            {
+              "key": "off",
+              "value": "NO WATER"
+            }
+          ],
+          "value": "noWater.value",
+          "valueType": "string"
+        }
+      }
+    ],
+    "actions": []
+  },
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  }
+}

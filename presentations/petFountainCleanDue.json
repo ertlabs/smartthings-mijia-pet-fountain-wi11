@@ -1,0 +1,33 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Cleaning due in",
+      "displayType": "state",
+      "state": {
+        "label": "{{cleanTime.value}} d"
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Cleaning due in",
+        "displayType": "numberField",
+        "numberField": {
+          "value": "cleanTime.value",
+          "valueType": "integer",
+          "range": [
+            0,
+            7
+          ]
+        }
+      }
+    ],
+    "actions": []
+  }
+}

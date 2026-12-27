@@ -1,0 +1,51 @@
+{
+  "dashboard": {
+    "states": [],
+    "actions": [],
+    "panelItems": []
+  },
+  "detailView": [
+    {
+      "label": "Pump / alert",
+      "displayType": "state",
+      "state": {
+        "label": "{{pumpBlocked.value}}",
+        "alternatives": [
+          {
+            "key": "on",
+            "value": "CHECK DEVICE",
+            "type": "active"
+          },
+          {
+            "key": "off",
+            "value": "OK",
+            "type": "inactive"
+          }
+        ]
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Pump / alert",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            {
+              "key": "on",
+              "value": "CHECK DEVICE"
+            },
+            {
+              "key": "off",
+              "value": "OK"
+            }
+          ],
+          "value": "pumpBlocked.value",
+          "valueType": "string"
+        }
+      }
+    ],
+    "actions": []
+  }
+}

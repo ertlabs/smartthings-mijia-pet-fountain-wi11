@@ -1,0 +1,7 @@
+name: 'Mijia Pet Drinking Fountain (MMGG WI11)'
+packageKey: 'mmgg-pet-waterer-wi11'
+description: 'Xiaomi/MMGG pet drinking fountain (mmgg.pet_waterer.wi11) over the local network using MIoT: dry-tank alert with elapsed dry time, pump-block and lid-open flags, filter, cotton and cleaning life.'
+vendorSupportInformation: 'https://github.com/ertlabs/smartthings-mijia-pet-fountain-wi11'
+permissions:
+  lan: {}
+  discovery: {}

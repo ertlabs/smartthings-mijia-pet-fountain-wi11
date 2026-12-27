@@ -1,0 +1,25 @@
+{
+  "name": "Pet Fountain Fault",
+  "attributes": {
+    "fault": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "noFaults",
+              "fault"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value"
+        ]
+      },
+      "enumCommands": []
+    }
+  },
+  "commands": {}
+}
